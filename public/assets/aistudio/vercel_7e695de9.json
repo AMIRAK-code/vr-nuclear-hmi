@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci --no-audit --no-fund || npm install --legacy-peer-deps --no-audit --no-fund",
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/dao/:path*",
+      "destination": "/api/dao?__p=:path*"
+    }
+  ]
+}
